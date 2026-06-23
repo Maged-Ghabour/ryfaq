@@ -438,7 +438,7 @@
           <h3>هل أنت مستعد لمضاعفة أرباحك؟</h3>
           <p>تواصل معنا الآن لتحليل متجرك أو موقعك والحصول على خطة نمو واضحة.</p>
         </div>
-        <a class="btn" href="#">احجز استشارتك المجانية</a>
+        <a class="btn" href="https://api.whatsapp.com/send/?phone=966539186252&text&type=phone_number" target="_blank">احجز استشارتك المجانية</a>
       </div>
     </div>
   </main>
